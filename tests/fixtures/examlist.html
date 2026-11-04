@@ -1,0 +1,119 @@
+	<!DOCTYPE html>
+<html lang="en">
+
+<script>
+    _HOST_ = "//mooc1-api.chaoxing.com";
+    _CP_ = "/mooc-ans";
+    _HOST_CP1_ = "//mooc1-api.chaoxing.com/mooc-ans";
+    // _HOST_CP2_ = _HOST_ + _CP_;
+    _HOST_CP2_ = _CP_;
+</script><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no" />
+    <title> 信息提示</title>
+<link rel="stylesheet" href="//mooc1-api.chaoxing.com/mooc-ans/css/tip.css?v=1.0.3">
+<link rel="stylesheet" href="//mooc1-api.chaoxing.com/mooc-ans/css/phone/number_font.css?v=2026-0605-1954"></link>
+	    <link rel="stylesheet" type="text/css" href="//mooc1-api.chaoxing.com/mooc-ans/css/exam/phone/examPadPublicStyle.css?v=2026-0722-1730"><script type="text/javascript" src="//mooc1-api.chaoxing.com/mooc-ans/static/js/domain.js"></script>
+<script src="//mooc1-api.chaoxing.com/mooc-ans/js/phone/protocolChaoXing/CXJSBridge.js"></script>
+<script src="//mooc-res2.chaoxing.com/mooc-ans/js/phone/zepto-1.1.6.min.js"></script>
+<script type="text/javascript">
+function _jsBridgeReady(){
+    var icon_src = location.origin + _CP_ + '/images/phone/';
+    jsBridge.postNotification('CLIENT_CUSTOM_LEFTBTN', {show:'1',icon:{ios:{iconHd:icon_src + 'back_icon3x.png',icon:icon_src + 'back_icon3x.png'},android:{iconHd:icon_src + 'backLevel_android_h.png',icon:icon_src + 'backLevel_android_h.png'}},option:"customLeftBinAction()"});
+	AppUtils.customMenu({show: 0});
+}
+function customLeftBinAction(tips){
+   try{
+        jsBridge.postNotification('CLIENT_EXIT_LEVEL', {message: tips || ''});
+    }catch(e){}
+}
+</script>
+</head>
+<body>
+            <script src="//mooc1-api.chaoxing.com/mooc-ans/js/phone/app.utils2.js?v=4"></script>
+<link rel="stylesheet" href="//mooc1-api.chaoxing.com/mooc-ans/css/exam/phone/tch-exam-H5title.css?v=2023-0815-1628">
+
+<div class="top-div" style="display:none">
+    <div class="top-div-con">
+        <span class="top-back-icon" onclick="backH5()" id="backIcon"></span>
+
+                    信息提示
+        
+
+        
+    </div>
+    <div class="top-het"></div>
+</div>
+<input type="hidden" value="" id="showBack">
+<script type="text/javascript">
+   function examBackUrl(){
+        try{
+             if(typeof(sessionStorage) == 'undefined'){
+        	    return '';
+        	 }
+    		 var backUrl = sessionStorage.getItem('_ExamBackUrl') || '';
+    		 return backUrl;
+    	}catch(err){
+    	    return '';
+    	}
+   }
+</script>
+<script type="text/javascript">
+    document.onreadystatechange = function () {
+        if (document.readyState == 'complete') {
+            if (!AppUtils.isChaoXingStudy()) {
+                $('.top-div').show();
+                            }
+            var showBack = $("#showBack").val();
+            if (showBack == 0) {
+                $("#backIcon").show();
+                $("#newIcon").show();
+            } else {
+                $("#backIcon").hide();
+                $("#newIcon").hide();
+            }
+        }
+    }
+
+    // loadType 0:当前页面打开 1:新页面打开
+    function gotoPage(url, title, loadType) {
+        if (AppUtils.isChaoXingStudy()) {
+            // var basePath = window.location.protocol + '//';
+            // url = basePath + url;
+            AppUtils.openUrl({
+                toolbarType: 1,
+                loadType: loadType,
+                webUrl: url,
+                title: title
+            });
+        } else {
+            window.location.href =  url;
+        }
+    }
+    function initFun() {
+        //标点击加号
+        $(".top-menu-icon").click(function () {
+            $(this).next(".top-add-ul").show()
+        })
+        $(".top-add-ul ul li").click(function () {
+            $(".top-add-ul").hide()
+        })
+
+
+        // 点击ul外任何地方，ul消失
+        $(document).mouseup(function (e) {
+            $('.top-add-ul').hide()
+        })
+    }
+
+</script> 	<div class="ybox">
+		<p class="blankTips">您好，本课程下暂未收到考试</p>
+	</div>
+
+</body>
+<script>
+    function backH5 (){
+        history.back()
+    }
+</script>
+</html>

@@ -1,0 +1,2140 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<title></title>
+	<link rel="stylesheet" type="text/css" href="/mooc2-ans/css/coursedata/common.css?v=2023-0908-1500"/>
+	<link rel="stylesheet" type="text/css" href="/mooc2-ans/css/coursedata/pop.css?v=2025-0527-1459"/>
+	<link rel="stylesheet" type="text/css" href="/mooc2-ans/css/courselist/q_chapter_icon.css"/>
+	<link rel="stylesheet" type="text/css" href="/mooc2-ans/css/courselist/q_chapter.css?v=2026-0828-1200"/>
+	<style>
+        *{outline: none}
+	    .chapter_item{cursor: pointer}
+	    .dataSearch{ width:200px; height:36px; border-radius:40px;position:relative;}
+        .dataSearch_input{ width:122px; height:34px;font-size:14px; color:#131B26;  border:1px solid #D5D7D9;background:none;position:absolute;left:0;top:0;z-index:2;padding:0 62px 0 14px; border-radius:40px;font-family:microsoft Yahei;}
+        .dataSearch_input:hover,.dataSearch:hover .dataSearch_input{border:1px solid #3a8bff;}
+        .dataSearch_input:focus{outline:none;border:1px solid #3a8bff;}
+        .dataSearch_bnt{ width:16px; height:16px;background:url(/mooc2-ans/images/knowledgepoints/ico-search.png) no-repeat 0 0; background-size:16px auto; border:0 none; cursor:pointer;position:absolute;right:14px;top:50%;margin-top:-8px;z-index:3;outline:none; overflow:hidden;}
+        .dataSearch_input:hover+.dataSearch_bnt,.dataSearch_input:focus+.dataSearch_bnt,.dataSearch:hover .dataSearch_bnt{background-position:0 -20px; background-size:16px auto;}
+        .dataSearch_dele{ width:14px; height:14px; background:url(/mooc2-ans/images/search_dele.png) no-repeat center/14px; display:block; position:absolute; right:40px; top:50%; margin-top:-7px; display:none; z-index:3;}
+        @supports (caret-color:#3a8bff) {
+            .dataSearch_input{
+                color:#131B26;
+                caret-color:#3a8bff;
+            }
+        }
+        .breadcrumb_a {
+             color: #3A8BFF;
+             display: block;
+             max-width: 100px;
+             overflow: hidden;
+             white-space: nowrap;
+             text-overflow: ellipsis;
+         }
+         .NoResult{
+             padding: 325px 0;
+             line-height: 20px;
+             font-size: 14px;
+             color: #8A8B99;
+             text-align: center;
+          }
+        .nodata {
+            text-align: center;
+            min-height: calc(100vh - 220px);
+            line-height: calc(100vh - 220px);
+            font-size: 14px;
+            color: #A8A8B3;
+            user-select: none;
+        }
+        .dataSearch_chapter_searchName{color: #3A8BFF;}
+
+        .catalog_tishi240>.bntHoverTips{ margin-left:-30px;}
+        .catalog_tishi240>.bntHoverTips i{ left:30px;}
+        .catalog_tishi320>.bntHoverTips{ margin-left:-30px;}
+        .catalog_tishi320>.bntHoverTips i{ left:30px;}
+        /*无障碍元素隐藏*/
+        .element-invisible-hidden {
+            position: absolute !important;
+            clip: rect(1px 1px 1px 1px); /* IE6, IE7 */
+            clip: rect(1px, 1px, 1px, 1px);
+        }
+        .popDiv{top:50%;transform:translate(-50%,-50%)}
+        .catalog_tishi273>.bntHoverTips{width:241px;padding:0 16px;left:50%;margin-left:-120px;opacity:0;visibility:hidden;-webkit-transition:opacity .1s .1s,visibility .1s .1s;-moz-transition:opacity .1s .1s,visibility .1s .1s;-ms-transition:opacity .1s .1s,visibility .1s .1s;-o-transition:opacity .1s .1s,visibility .1s .1s;transition:opacity .1s .1s,visibility .1s .1s}
+        .catalog_tishi273:hover>.bntHoverTips{display:block;opacity:1;visibility:visible;-webkit-transition:opacity .3s 1s,visibility .3s .3s;-moz-transition:opacity .3s 1s,visibility .3s .3s;-ms-transition:opacity .3s 1s,visibility .3s .3s;-o-transition:opacity .3s 1s,visibility .3s .3s;transition:opacity .3s 1s,visibility .3s .3s}
+        .xs_table .catalog_task .icon-chuangguan.catalog_tishi273>.bntHoverTips,.xs_table .catalog_task .icon-dingshi>.bntHoverTips{height:54px;line-height:17px;top:-65px;text-align:left}
+        .xs_table .catalog_task .icon-chuangguan.catalog_tishi273 .bntHoverTips i,.xs_table .catalog_task .icon-dingshi .bntHoverTips i{top:54px;left:60px}
+        .xs_table .catalog_task .icon-chuangguan.catalog_tishi273 .bntHoverTips em,.xs_table .catalog_task .icon-dingshi .bntHoverTips em{display: inline-block;margin-top:10px;letter-spacing: 0.3px;}
+		.stuStudyProgress{margin-left:30px;}
+		.stuStudyProgress_btn{height:32px;padding:0 14px;border:0;border-radius:16px;background:#3A8BFF;color:#fff;font-size:14px;line-height:32px;cursor:pointer;}
+		.stuStudyProgress_btn img{width:16px;height:16px;margin-right:5px;vertical-align:-3px;}
+		.stuStudyProgress_btn_complete{background:#F0F1F2;color:#A8A8B3;cursor:default;}
+		.stuLastStudy{display:inline-flex;height:22px;margin-left:8px;padding:2px 8px;box-sizing:border-box;align-items:center;gap:3px;border-radius:4px;background:#E6F4FF;color:#3A8BFF;font-size:12px;line-height:18px;vertical-align:middle;}
+		.stuLastStudy img{width:12px;height:12px;}
+	</style>
+</head>
+<body >
+    <div class="fanyaChapter" id="fanyaChapter">
+<input type="hidden" value="498981297" class="cpi" id="cpi"/>
+<input type="hidden" id="bulletFormat" value=""/>
+<input type="hidden" id="courseId" value="255826831"/>
+<input type="hidden" id="clazzId" value="131118343"/>
+<input type="hidden" id="enc" value="4fadc5ae733be4827db957f507ef120a"/>
+<input type="hidden" id="catalog" value="目录"/>
+<div class="fanyaChapterWhite">
+    <div class="chapter_head clearfix">
+        <div class="dataSearch fr" style="margin-left: 30px;">
+            <div class="fl DySeleft">
+                    <a class="dataSearch_dele" href="javascript:" style="display: none;"></a>
+                                <input type="text" id="searchChapterListByName" name="searchChapterListByName" value="" class="dataSearch_input fl" placeholder="搜索" style="width:122px;padding:0 62px 0 14px;"/>
+                <input type="button" onclick="searchChapterListByName()" value="" class="dataSearch_bnt fl" style="top:18px" aria-label="搜索"/>
+            </div>
+        </div>
+
+    </div>
+    <div class="chapter_body xs_table">
+        <div class="chapter_th">
+            <span class="chapter_th_mulu"><div class="inputCheck fl"><input type="checkbox" name="checkbox" value="" /></div><div id="chapterMsg" style="display: inline;">目录</div></span>
+            <span class="chapter_th_renwu">状态</span>
+        </div>
+        <input type="hidden" value="-1" id="countListSearchChapter"/>
+        <div class="chapter_td">
+            <div class="chapter_verticalLine"></div>
+                        <div class="chapter_unit">
+                            <div class="chapter_item">
+                                <div class="catalog_title chapter_Thats_bnt">
+                                    <div class="inputCheck fl firstNode"><input type="checkbox" name="checkbox" value=""/></div>
+                                    <div class="catalog_num fl"><span><i><em style="font-style:normal;">1</em></i></span></div>
+                                    <div class="catalog_name newCatalog_name" tabindex="0">
+                                        <a class="clicktitle">
+                                            <span title="绪论">
+                                                                                        绪论 </span>
+                                        </a>
+                                                                        </div>
+                                        <span class="catalog_upDown icon-down catalog_upDown_active"></span>
+                                </div>
+                            </div>
+                            <!-- 第二级开始 -->
+                                <div class="catalog_level" style="display:block;">
+                                    <ul>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1047210167"
+                                                         onclick="toOld('255826831', '1047210167', '131118343',0)"
+                                                         href="javascript:;" title="人工智能时代人才培养模式变革"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047210167"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047210167"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">1.1</span> 人工智能时代人才培养模式变革 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1047210405"
+                                                         onclick="toOld('255826831', '1047210405', '131118343',0)"
+                                                         href="javascript:;" title="人工智能时代教师能力结构"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047210405"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047210405"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">1.2</span> 人工智能时代教师能力结构 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1047210646"
+                                                         onclick="toOld('255826831', '1047210646', '131118343',0)"
+                                                         href="javascript:;" title="课程定位与教育创新"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047210646"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047210646"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">1.3</span> 课程定位与教育创新 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1094281692"
+                                                         onclick="toOld('255826831', '1094281692', '131118343',0)"
+                                                         href="javascript:;" title="单元测试"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1094281692"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1094281692"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">1.4</span> 单元测试 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                    </ul>
+                                </div>
+                            <!-- 第二级结束 -->
+                        </div>
+                        <div class="chapter_unit">
+                            <div class="chapter_item">
+                                <div class="catalog_title chapter_Thats_bnt">
+                                    <div class="inputCheck fl firstNode"><input type="checkbox" name="checkbox" value=""/></div>
+                                    <div class="catalog_num fl"><span><i><em style="font-style:normal;">2</em></i></span></div>
+                                    <div class="catalog_name newCatalog_name" tabindex="0">
+                                        <a class="clicktitle">
+                                            <span title="基于AI的学习与教学环境设计">
+                                                                                        基于AI的学习与教学环境设计 </span>
+                                        </a>
+                                                                        </div>
+                                        <span class="catalog_upDown icon-down catalog_upDown_active"></span>
+                                </div>
+                            </div>
+                            <!-- 第二级开始 -->
+                                <div class="catalog_level" style="display:block;">
+                                    <ul>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1047211065"
+                                                         onclick="toOld('255826831', '1047211065', '131118343',0)"
+                                                         href="javascript:;" title="AI支持的自主学习环境"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047211065"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047211065"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">2.1</span> AI支持的自主学习环境 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                        <ul>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047211291"
+                                                                             onclick="toOld('255826831', '1047211291', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="AI作为学习助手">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047211291" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047211291"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">2.1.1</span> AI作为学习助手 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047211438"
+                                                                             onclick="toOld('255826831', '1047211438', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="AI作为资源助手">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047211438" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047211438"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">2.1.2</span> AI作为资源助手 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047211512"
+                                                                             onclick="toOld('255826831', '1047211512', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="AI作为研究助手">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047211512" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047211512"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">2.1.3</span> AI作为研究助手 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                        </ul>
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1047211704"
+                                                         onclick="toOld('255826831', '1047211704', '131118343',0)"
+                                                         href="javascript:;" title="AI支持的学科课程教学环境"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047211704"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047211704"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">2.2</span> AI支持的学科课程教学环境 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                        <ul>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047212962"
+                                                                             onclick="toOld('255826831', '1047212962', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="DeepSeek本地部署">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047212962" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047212962"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">2.2.1</span> DeepSeek本地部署 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047213285"
+                                                                             onclick="toOld('255826831', '1047213285', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="本地知识库构建与应用">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047213285" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047213285"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">2.2.2</span> 本地知识库构建与应用 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047213758"
+                                                                             onclick="toOld('255826831', '1047213758', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="面向学科的智能体搭建与应用">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047213758" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047213758"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">2.2.3</span> 面向学科的智能体搭建与应用 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                        </ul>
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1047213988"
+                                                         onclick="toOld('255826831', '1047213988', '131118343',0)"
+                                                         href="javascript:;" title="了解本课程的AI助手"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047213988"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047213988"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">2.3</span> 了解本课程的AI助手 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                        <ul>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047214252"
+                                                                             onclick="toOld('255826831', '1047214252', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="了解本课程的AI助手">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047214252" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047214252"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">2.3.1</span> 了解本课程的AI助手 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                        </ul>
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1094276405"
+                                                         onclick="toOld('255826831', '1094276405', '131118343',0)"
+                                                         href="javascript:;" title="单元测试"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1094276405"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1094276405"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">2.4</span> 单元测试 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                    </ul>
+                                </div>
+                            <!-- 第二级结束 -->
+                        </div>
+                        <div class="chapter_unit">
+                            <div class="chapter_item">
+                                <div class="catalog_title chapter_Thats_bnt">
+                                    <div class="inputCheck fl firstNode"><input type="checkbox" name="checkbox" value=""/></div>
+                                    <div class="catalog_num fl"><span><i><em style="font-style:normal;">3</em></i></span></div>
+                                    <div class="catalog_name newCatalog_name" tabindex="0">
+                                        <a class="clicktitle">
+                                            <span title="学生发展与学习分析">
+                                                                                        学生发展与学习分析 </span>
+                                        </a>
+                                                                        </div>
+                                        <span class="catalog_upDown icon-down catalog_upDown_active"></span>
+                                </div>
+                            </div>
+                            <!-- 第二级开始 -->
+                                <div class="catalog_level" style="display:block;">
+                                    <ul>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1047214471"
+                                                         onclick="toOld('255826831', '1047214471', '131118343',0)"
+                                                         href="javascript:;" title="学生发展的阶段性特征"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047214471"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047214471"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">3.1</span> 学生发展的阶段性特征 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                        <ul>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047214715"
+                                                                             onclick="toOld('255826831', '1047214715', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="学生身心发展特征">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047214715" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047214715"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">3.1.1</span> 学生身心发展特征 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                        </ul>
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1047214923"
+                                                         onclick="toOld('255826831', '1047214923', '131118343',0)"
+                                                         href="javascript:;" title="AI支持的学生学习分析"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047214923"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047214923"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">3.2</span> AI支持的学生学习分析 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                        <ul>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047215058"
+                                                                             onclick="toOld('255826831', '1047215058', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="学情画像构建">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047215058" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047215058"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">3.2.1</span> 学情画像构建 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047215249"
+                                                                             onclick="toOld('255826831', '1047215249', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="AI支持的知识掌握分析">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047215249" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047215249"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">3.2.2</span> AI支持的知识掌握分析 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047215395"
+                                                                             onclick="toOld('255826831', '1047215395', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="AI支持的学习态度分析">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047215395" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047215395"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">3.2.3</span> AI支持的学习态度分析 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047215411"
+                                                                             onclick="toOld('255826831', '1047215411', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="AI支持的动作技能分析">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047215411" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047215411"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">3.2.4</span> AI支持的动作技能分析 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                        </ul>
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1094278711"
+                                                         onclick="toOld('255826831', '1094278711', '131118343',0)"
+                                                         href="javascript:;" title="单元测试"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1094278711"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1094278711"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">3.3</span> 单元测试 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                    </ul>
+                                </div>
+                            <!-- 第二级结束 -->
+                        </div>
+                        <div class="chapter_unit">
+                            <div class="chapter_item">
+                                <div class="catalog_title chapter_Thats_bnt">
+                                    <div class="inputCheck fl firstNode"><input type="checkbox" name="checkbox" value=""/></div>
+                                    <div class="catalog_num fl"><span><i><em style="font-style:normal;">4</em></i></span></div>
+                                    <div class="catalog_name newCatalog_name" tabindex="0">
+                                        <a class="clicktitle">
+                                            <span title="学习内容的个性化">
+                                                                                        学习内容的个性化 </span>
+                                        </a>
+                                                                        </div>
+                                        <span class="catalog_upDown icon-down catalog_upDown_active"></span>
+                                </div>
+                            </div>
+                            <!-- 第二级开始 -->
+                                <div class="catalog_level" style="display:block;">
+                                    <ul>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1047215624"
+                                                         onclick="toOld('255826831', '1047215624', '131118343',0)"
+                                                         href="javascript:;" title="AI支持的课程标准分析"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047215624"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047215624"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">4.1</span> AI支持的课程标准分析 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1047216805"
+                                                         onclick="toOld('255826831', '1047216805', '131118343',0)"
+                                                         href="javascript:;" title="AI支持的教材分析"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047216805"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047216805"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">4.2</span> AI支持的教材分析 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1047216948"
+                                                         onclick="toOld('255826831', '1047216948', '131118343',0)"
+                                                         href="javascript:;" title="AI支持的教学内容分析方法"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047216948"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047216948"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">4.3</span> AI支持的教学内容分析方法 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1047217014"
+                                                         onclick="toOld('255826831', '1047217014', '131118343',0)"
+                                                         href="javascript:;" title="AI支持的个性化学习内容设计"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047217014"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047217014"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">4.4</span> AI支持的个性化学习内容设计 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                        <ul>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047217233"
+                                                                             onclick="toOld('255826831', '1047217233', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="AI支持的个性化学习内容设计">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047217233" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047217233"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">4.4.1</span> AI支持的个性化学习内容设计 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047217326"
+                                                                             onclick="toOld('255826831', '1047217326', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="AI支持个性化学习内容设计案例">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047217326" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047217326"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">4.4.2</span> AI支持个性化学习内容设计案例 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                        </ul>
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1094278993"
+                                                         onclick="toOld('255826831', '1094278993', '131118343',0)"
+                                                         href="javascript:;" title="单元测试"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1094278993"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1094278993"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">4.5</span> 单元测试 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                    </ul>
+                                </div>
+                            <!-- 第二级结束 -->
+                        </div>
+                        <div class="chapter_unit">
+                            <div class="chapter_item">
+                                <div class="catalog_title chapter_Thats_bnt">
+                                    <div class="inputCheck fl firstNode"><input type="checkbox" name="checkbox" value=""/></div>
+                                    <div class="catalog_num fl"><span><i><em style="font-style:normal;">5</em></i></span></div>
+                                    <div class="catalog_name newCatalog_name" tabindex="0">
+                                        <a class="clicktitle">
+                                            <span title="基于AI的学习资源开发">
+                                                                                        基于AI的学习资源开发 </span>
+                                        </a>
+                                                                        </div>
+                                        <span class="catalog_upDown icon-down catalog_upDown_active"></span>
+                                </div>
+                            </div>
+                            <!-- 第二级开始 -->
+                                <div class="catalog_level" style="display:block;">
+                                    <ul>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1047218602"
+                                                         onclick="toOld('255826831', '1047218602', '131118343',0)"
+                                                         href="javascript:;" title="学习资源类型"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047218602"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047218602"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">5.1</span> 学习资源类型 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                        <ul>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047218680"
+                                                                             onclick="toOld('255826831', '1047218680', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="学习资源类型">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047218680" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047218680"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">5.1.1</span> 学习资源类型 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                        </ul>
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1047218850"
+                                                         onclick="toOld('255826831', '1047218850', '131118343',0)"
+                                                         href="javascript:;" title="AI生成教学资源的理念"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047218850"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047218850"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">5.2</span> AI生成教学资源的理念 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                        <ul>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047219018"
+                                                                             onclick="toOld('255826831', '1047219018', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="数字教学资源的AI生成观">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047219018" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047219018"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">5.2.1</span> 数字教学资源的AI生成观 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                        </ul>
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1047219080"
+                                                         onclick="toOld('255826831', '1047219080', '131118343',0)"
+                                                         href="javascript:;" title="数字学习资源的AI生成"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047219080"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047219080"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">5.3</span> 数字学习资源的AI生成 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                        <ul>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047219092"
+                                                                             onclick="toOld('255826831', '1047219092', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="图像素材的AI生成">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047219092" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047219092"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">5.3.1</span> 图像素材的AI生成 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047219300"
+                                                                             onclick="toOld('255826831', '1047219300', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="音频素材的AI生成">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047219300" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047219300"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">5.3.2</span> 音频素材的AI生成 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047219309"
+                                                                             onclick="toOld('255826831', '1047219309', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="视频素材的AI生成">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047219309" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047219309"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">5.3.3</span> 视频素材的AI生成 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047219398"
+                                                                             onclick="toOld('255826831', '1047219398', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="3d素材的AI生成">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047219398" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047219398"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">5.3.4</span> 3d素材的AI生成 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047219446"
+                                                                             onclick="toOld('255826831', '1047219446', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="课件的AI生成">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047219446" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047219446"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">5.3.5</span> 课件的AI生成 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047219512"
+                                                                             onclick="toOld('255826831', '1047219512', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="白板课件的AI生成">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047219512" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047219512"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">5.3.6</span> 白板课件的AI生成 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047219604"
+                                                                             onclick="toOld('255826831', '1047219604', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="教学微视频的AI生成">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047219604" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047219604"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">5.3.7</span> 教学微视频的AI生成 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                        </ul>
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1047219675"
+                                                         onclick="toOld('255826831', '1047219675', '131118343',0)"
+                                                         href="javascript:;" title="AI在学习资源交互设计中的应用"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047219675"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047219675"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">5.4</span> AI在学习资源交互设计中的应用 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                        <ul>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047219690"
+                                                                             onclick="toOld('255826831', '1047219690', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="AI在学习资源交互设计中的应用">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047219690" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047219690"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">5.4.1</span> AI在学习资源交互设计中的应用 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                        </ul>
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1094279615"
+                                                         onclick="toOld('255826831', '1094279615', '131118343',0)"
+                                                         href="javascript:;" title="单元测试"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1094279615"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1094279615"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">5.5</span> 单元测试 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                    </ul>
+                                </div>
+                            <!-- 第二级结束 -->
+                        </div>
+                        <div class="chapter_unit">
+                            <div class="chapter_item">
+                                <div class="catalog_title chapter_Thats_bnt">
+                                    <div class="inputCheck fl firstNode"><input type="checkbox" name="checkbox" value=""/></div>
+                                    <div class="catalog_num fl"><span><i><em style="font-style:normal;">6</em></i></span></div>
+                                    <div class="catalog_name newCatalog_name" tabindex="0">
+                                        <a class="clicktitle">
+                                            <span title="AI支持的教学过程创新">
+                                                                                        AI支持的教学过程创新 </span>
+                                        </a>
+                                                                        </div>
+                                        <span class="catalog_upDown icon-down catalog_upDown_active"></span>
+                                </div>
+                            </div>
+                            <!-- 第二级开始 -->
+                                <div class="catalog_level" style="display:block;">
+                                    <ul>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1047219977"
+                                                         onclick="toOld('255826831', '1047219977', '131118343',0)"
+                                                         href="javascript:;" title="教学过程的本质、基本阶段和最优化理论"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047219977"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047219977"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">6.1</span> 教学过程的本质、基本阶段和最优化理论 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                        <ul>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047220113"
+                                                                             onclick="toOld('255826831', '1047220113', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="AI与教学过程最优化（教师为中心）">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047220113" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047220113"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">6.1.1</span> AI与教学过程最优化（教师为中心） 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047220185"
+                                                                             onclick="toOld('255826831', '1047220185', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="AI与教学过程最优化（学生为中心）">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047220185" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047220185"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">6.1.2</span> AI与教学过程最优化（学生为中心） 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                        </ul>
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1047220105"
+                                                         onclick="toOld('255826831', '1047220105', '131118343',0)"
+                                                         href="javascript:;" title="AI与课堂教学创新"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047220105"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047220105"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">6.2</span> AI与课堂教学创新 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                        <ul>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047230291"
+                                                                             onclick="toOld('255826831', '1047230291', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="AI支持的教学情境创设">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047230291" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047230291"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">6.2.1</span> AI支持的教学情境创设 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047230311"
+                                                                             onclick="toOld('255826831', '1047230311', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="AI增强的课堂教学互动">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047230311" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047230311"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">6.2.2</span> AI增强的课堂教学互动 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047230606"
+                                                                             onclick="toOld('255826831', '1047230606', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="AI支持的实时评估与精准辅导">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047230606" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047230606"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">6.2.3</span> AI支持的实时评估与精准辅导 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                        </ul>
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1047230758"
+                                                         onclick="toOld('255826831', '1047230758', '131118343',0)"
+                                                         href="javascript:;" title="AI支持的学生学习"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047230758"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047230758"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">6.3</span> AI支持的学生学习 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                        <ul>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047230830"
+                                                                             onclick="toOld('255826831', '1047230830', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="AI赋能自主学习">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047230830" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047230830"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">6.3.1</span> AI赋能自主学习 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047230892"
+                                                                             onclick="toOld('255826831', '1047230892', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="AI激发的创新创造">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047230892" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047230892"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">6.3.2</span> AI激发的创新创造 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                        </ul>
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1094280846"
+                                                         onclick="toOld('255826831', '1094280846', '131118343',0)"
+                                                         href="javascript:;" title="单元测试"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1094280846"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1094280846"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">6.4</span> 单元测试 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                    </ul>
+                                </div>
+                            <!-- 第二级结束 -->
+                        </div>
+                        <div class="chapter_unit">
+                            <div class="chapter_item">
+                                <div class="catalog_title chapter_Thats_bnt">
+                                    <div class="inputCheck fl firstNode"><input type="checkbox" name="checkbox" value=""/></div>
+                                    <div class="catalog_num fl"><span><i><em style="font-style:normal;">7</em></i></span></div>
+                                    <div class="catalog_name newCatalog_name" tabindex="0">
+                                        <a class="clicktitle">
+                                            <span title="AI与教师发展">
+                                                                                        AI与教师发展 </span>
+                                        </a>
+                                                                        </div>
+                                        <span class="catalog_upDown icon-down catalog_upDown_active"></span>
+                                </div>
+                            </div>
+                            <!-- 第二级开始 -->
+                                <div class="catalog_level" style="display:block;">
+                                    <ul>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1047267463"
+                                                         onclick="toOld('255826831', '1047267463', '131118343',0)"
+                                                         href="javascript:;" title="AIGC时代的教师智能素养"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047267463"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047267463"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">7.1</span> AIGC时代的教师智能素养 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                        <ul>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047267726"
+                                                                             onclick="toOld('255826831', '1047267726', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="AIGC时代教师智能素养">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047267726" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047267726"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">7.1.1</span> AIGC时代教师智能素养 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                        </ul>
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1047267955"
+                                                         onclick="toOld('255826831', '1047267955', '131118343',0)"
+                                                         href="javascript:;" title="AI支持的教学分析与教研活动"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047267955"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047267955"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">7.2</span> AI支持的教学分析与教研活动 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                        <ul>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047268170"
+                                                                             onclick="toOld('255826831', '1047268170', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="AI赋能课堂教学分析">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047268170" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047268170"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">7.2.1</span> AI赋能课堂教学分析 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047268210"
+                                                                             onclick="toOld('255826831', '1047268210', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="AI支持的教研活动">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047268210" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047268210"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">7.2.2</span> AI支持的教研活动 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                        </ul>
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1047268503"
+                                                         onclick="toOld('255826831', '1047268503', '131118343',0)"
+                                                         href="javascript:;" title="AI支持的科研训练"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047268503"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047268503"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">7.3</span> AI支持的科研训练 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                        <ul>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047268679"
+                                                                             onclick="toOld('255826831', '1047268679', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="AI支持的课题申报">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047268679" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047268679"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">7.3.1</span> AI支持的课题申报 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047268766"
+                                                                             onclick="toOld('255826831', '1047268766', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="AI支持的论文写作">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047268766" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047268766"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">7.3.2</span> AI支持的论文写作 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                        </ul>
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1094280878"
+                                                         onclick="toOld('255826831', '1094280878', '131118343',0)"
+                                                         href="javascript:;" title="单元测试"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1094280878"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1094280878"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">7.4</span> 单元测试 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                    </ul>
+                                </div>
+                            <!-- 第二级结束 -->
+                        </div>
+                        <div class="chapter_unit">
+                            <div class="chapter_item">
+                                <div class="catalog_title chapter_Thats_bnt">
+                                    <div class="inputCheck fl firstNode"><input type="checkbox" name="checkbox" value=""/></div>
+                                    <div class="catalog_num fl"><span><i><em style="font-style:normal;">8</em></i></span></div>
+                                    <div class="catalog_name newCatalog_name" tabindex="0">
+                                        <a class="clicktitle">
+                                            <span title="AI与班级管理">
+                                                                                        AI与班级管理 </span>
+                                        </a>
+                                                                        </div>
+                                        <span class="catalog_upDown icon-down catalog_upDown_active"></span>
+                                </div>
+                            </div>
+                            <!-- 第二级开始 -->
+                                <div class="catalog_level" style="display:block;">
+                                    <ul>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1047269152"
+                                                         onclick="toOld('255826831', '1047269152', '131118343',0)"
+                                                         href="javascript:;" title="班级日常事务的智能化管理"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047269152"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047269152"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">8.1</span> 班级日常事务的智能化管理 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                        <ul>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047269160"
+                                                                             onclick="toOld('255826831', '1047269160', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="智能考勤与行为分析">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047269160" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047269160"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">8.1.1</span> 智能考勤与行为分析 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047269244"
+                                                                             onclick="toOld('255826831', '1047269244', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="智能通知与信息处理">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047269244" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047269244"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">8.1.2</span> 智能通知与信息处理 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047269412"
+                                                                             onclick="toOld('255826831', '1047269412', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="智能化应急事件处置">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047269412" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047269412"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">8.1.3</span> 智能化应急事件处置 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                        </ul>
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1047269475"
+                                                         onclick="toOld('255826831', '1047269475', '131118343',0)"
+                                                         href="javascript:;" title="学生心理健康的AI辅助监测"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047269475"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047269475"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">8.2</span> 学生心理健康的AI辅助监测 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                        <ul>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047269523"
+                                                                             onclick="toOld('255826831', '1047269523', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="AI赋能心理健康动态监测及预防教育">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047269523" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047269523"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">8.2.1</span> AI赋能心理健康动态监测及预防教育 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047269579"
+                                                                             onclick="toOld('255826831', '1047269579', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="AI赋能特需学生心理支持与危机干预">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047269579" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047269579"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">8.2.2</span> AI赋能特需学生心理支持与危机干预 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                        </ul>
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1047269612"
+                                                         onclick="toOld('255826831', '1047269612', '131118343',0)"
+                                                         href="javascript:;" title="班级文化建设的AI赋能路径"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047269612"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047269612"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">8.3</span> 班级文化建设的AI赋能路径 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                        <ul>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047269647"
+                                                                             onclick="toOld('255826831', '1047269647', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="AI支持班级环境文化营造">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047269647" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047269647"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">8.3.1</span> AI支持班级环境文化营造 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047269827"
+                                                                             onclick="toOld('255826831', '1047269827', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="AI如何助力班级活动文化创生">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047269827" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047269827"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">8.3.2</span> AI如何助力班级活动文化创生 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                        </ul>
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1047269950"
+                                                         onclick="toOld('255826831', '1047269950', '131118343',0)"
+                                                         href="javascript:;" title="家校协同育人的智能升级"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047269950"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047269950"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">8.4</span> 家校协同育人的智能升级 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                        <ul>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047270069"
+                                                                             onclick="toOld('255826831', '1047270069', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="家校智能沟通与资源共享">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047270069" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047270069"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">8.4.1</span> 家校智能沟通与资源共享 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="chapter_item" id="cur1047270086"
+                                                                             onclick="toOld('255826831', '1047270086', '131118343',0)"
+                                                                             href="javascript:;"
+                                                                             title="家校协同活动与联合干预">
+                                                                            <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1047270086" role="link">
+                                                                                <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1047270086"/></div>
+                                                                                <div class="catalog_name newCatalog_name" >
+                                                                                    <a class="clicktitle">
+                                                                                        <span class="catalog_sbar">8.4.2</span> 家校协同活动与联合干预 
+                                                                                    </a>
+                                                                                </div>
+                                                                                <div class="catalog_task">
+                                                                                                <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!-- 第四级开始 -->
+                                                                        <!-- 第四级结束 -->
+                                                                    </li>
+                                                        </ul>
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                                <li>
+                                                    <div class="chapter_item" id="cur1094281598"
+                                                         onclick="toOld('255826831', '1094281598', '131118343',0)"
+                                                         href="javascript:;" title="单元测试"
+>
+                                                        <div class="catalog_title" tabindex="0" aria-labelledby="tab_cur1094281598"  role="link">
+                                                            <div class="inputCheck fl"><input type="checkbox" name="checkbox" value="1094281598"/></div>
+                                                            <div class="catalog_name newCatalog_name" >
+                                                                <a class="clicktitle">
+                                                                    <span class="catalog_sbar">8.5</span> 单元测试 
+                                                                </a>
+                                                            </div>
+                                                            <div class="catalog_task">
+
+                                                                            <div class="catalog_state icon_yiwanc catalog_tishi56"><span class="bntHoverTips">已完成<i></i></span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- 第三级开始 -->
+                                                    <!-- 第三级结束 -->
+                                                </li>
+                                    </ul>
+                                </div>
+                            <!-- 第二级结束 -->
+                        </div>
+        </div>
+    </div>
+</div>
+    </div>
+<!-- 教材详情 start -->
+<!-- 教材详情 end-->
+<script type="text/javascript" async
+		src="https://fystat-ans.chaoxing.com/log/setlog?personid=498981297&courseId=255826831&classId=131118343&encode=43d531a0c62816eae7b6c136b83e208f"></script>
+<script src="../js/backtop.min.js" language="javascript" type="text/javascript"></script>
+
+<script type="text/javascript" src="//mooc-res2.chaoxing.com/mooc2-ans/js/common/jquery.min.js"></script>
+<script type="text/javascript" src="//mooc-res2.chaoxing.com/mooc2-ans/js/common/jquery.nicescroll.min.js"></script><script type="text/javascript" src="/mooc2-ans/js/ServerHost.js"></script>
+<script type="text/javascript" src="//mooc-res2.chaoxing.com/mooc2-ans/js/common/poptoast.js?v=2023-1208-1109"></script>
+<script type="text/javascript" src="//mooc-res2.chaoxing.com/mooc2-ans/js/common/poplayout.js?v=2023-1208-1109"></script>
+<script type="text/javascript">
+	var bulletFormat = "";
+	if (bulletFormat != "null" && bulletFormat == "Dot") {
+		$(".catalog_sbar").hide();
+		$(".catalog_num span i em").hide();
+	}
+
+    var curProgress = "";
+    try {
+        curProgress = window.localStorage.getItem("405944638_255826831");
+    } catch (e) {
+    }
+    $('#fanyaChapter').on('click','.chapter_Thats_bnt',function(ev){
+	// $('.chapter_Thats_bnt').click(function(ev){
+		if($(ev.target).hasClass('inputCheck')) return
+		if($(ev.target).hasClass('popSetupBnt')) return
+		var thatsThis = $(this).parent().next()
+		if(thatsThis.is(':visible')){
+			thatsThis.slideUp(300)
+			$(this).find('.catalog_upDown').removeClass('catalog_upDown_active')
+		}else{
+			thatsThis.slideDown(300)
+			$(this).find('.catalog_upDown').addClass('catalog_upDown_active')
+		}
+	})
+	$(document).on('click','.back_to_top',function(){
+		$('html,body').animate({scrollTop: '0px'}, 300);
+	})
+
+    var isToOldLink = false;
+
+    function initStuStudyProgress() {
+    }
+
+    function toOld(courseid, knowledgeId, clazzid, hidetype) {
+        if(isToOldLink) {
+            return;
+        }
+        if (typeof hidetype == "undefined") {
+            hidetype = 0;
+        }
+		var mooc1Domain = ServerHost.mooc1Domain;
+		var enc = "4fadc5ae733be4827db957f507ef120a";
+		var cpi = 498981297;
+		var fanyaVersion = 0;
+        var referUrl = mooc1Domain + "/mycourse/studentstudy?chapterId=" + knowledgeId + "&courseId=" + courseid + "&clazzid=" + clazzid + "&cpi=" + cpi + "&enc=" + enc + "&mooc2=1" + "&hidetype=" + hidetype + "&fanyaVersion=" + fanyaVersion;
+		var transferUrl = mooc1Domain + "/mycourse/transfer?moocId=" + courseid + "&clazzid=" + clazzid + "&linkTime=" + new Date().getTime() + "&ut=s&refer=" + encodeURIComponent(referUrl);
+		top.location.href = transferUrl;
+        isToOldLink = true;
+	}
+    // 学生章节搜索
+    function searchChapterListByName() {
+        var courseId = $("#courseId").val();
+        var clazzId = $("#clazzId").val();
+        var cpi = $("#cpi").val();
+        var searchChapterListByName = document.getElementById('searchChapterListByName').value.trim();
+        var t = Date.now();
+        var jumpUrl = "/mooc2-ans/mycourse/studentcourse?courseid=" + courseId + "&clazzid="
+            + clazzId + "&cpi=" + cpi + "&searchChapterListByName=" + searchChapterListByName + "&searchKeyFlag=1" + "&t=" + t + "&ut=s";
+        reloadPage(jumpUrl);
+    }
+    // 返回上一级全部目录
+    function backToAllChapter() {
+        var courseId = $("#courseId").val();
+        var clazzId = $("#clazzId").val();
+        var cpi = $("#cpi").val();
+        $('#searchChapterListByName').val("")
+        var t = Date.now();
+        var jumpUrl = "/mooc2-ans/mycourse/studentcourse?courseid=" + courseId + "&clazzid="
+                + clazzId + "&cpi=" + cpi  + "&searchKeyFlag=1" + "&t=" + t + "&ut=s";
+        reloadPage(jumpUrl);
+    }
+    //局部刷新页面
+    function reloadPage(jumpUrl) {
+        var courseDataContent = $("#fanyaChapter");
+        var searchChapterListByName = document.getElementById('searchChapterListByName').value.trim();
+        jQuery.ajax({
+            type: "get",
+            url: jumpUrl,
+            dataType: 'html',
+            async: false,
+            success: function (data) {
+                data = data.replace(/(^\s*)|(\s*$)/g, "");
+                courseDataContent.empty();
+                courseDataContent.append(data);
+                var bulletFormat = "";
+                if (bulletFormat != "null" && bulletFormat == "Dot") {
+                    $(".catalog_sbar").hide();
+                    $(".catalog_num span i em").hide();
+                }
+                if (searchChapterListByName == "undefined" || searchChapterListByName === "") {
+                    $("#chapterMsg").html($("#catalog").val())
+                } else {
+                    var countListSearchChapter = document.getElementById('countListSearchChapter').value;
+                    // $("#catalogSelect").attr("href","javascript:;");
+                    $("#chapterMsg").html('<div style="display: inline-block;"><li style="float: left;"><a class="breadcrumb_a" href="javascript:" onClick="backToAllChapter()">全部目录</a></li>' +
+                        '<li style="float: left;">' + ' > 搜索”' + searchChapterListByName + '“的相关结果 共' + countListSearchChapter + '个' + '</li></div>')
+                }
+                initStuStudyProgress();
+            }});
+    }
+    // 搜索框添加 X
+    $('#fanyaChapter').on('input', '.dataSearch_input', function () {
+        var searchValue = $(this).val().trim();
+        if (searchValue == "undefined" || searchValue === "") {
+            $(this).parent().find(".dataSearch_dele").hide()
+        } else {
+            $(this).parent().find(".dataSearch_dele").show()
+        }
+    })
+
+    // $('.dataSearch_dele').click(function(){
+    $('#fanyaChapter').on('click','.dataSearch_dele',function(){
+        $('#searchChapterListByName').val("")
+        // $(this).hide()
+        searchChapterListByName();
+    })
+
+    //回车事件绑定
+    // $('#searchChapterListByName').bind('keyup', function(event) {
+    $('#fanyaChapter').bind('keyup', '#searchChapterListByName', function(event) {
+        if (event.keyCode == "13") {
+            //回车执行查询
+            searchChapterListByName();
+        }
+    });
+    // 教材详情
+    $('.fanyaChapterWhite').on('click','.chapter_textbook',function(ev){
+        if ($('.textbookShowHide').hasClass("detailSuccess")) {
+            $('.textbookShowHide').fullFadeIn();
+            $('.textbookShowHide').addClass('maskFadeOut');
+            $('body').addClass('popOverflow');
+        } else {
+            var cpi = $("#cpi").val();
+            var courseId = $("#courseId").val();
+            $.ajax({
+                type : "get",
+                url : "/mooc2-ans/mycourse/get-textbook-details",
+                dataType :'json',
+                data : {
+                    courseid: courseId,
+                    ut: "s",
+                    cpi: cpi
+                },
+                success: function(data){
+                    if(data.result == 1) {
+                        if ($('.textbookShowHide').length > 0) {
+                            var textbookDetail = data.data;
+                            if (textbookDetail && !$.isEmptyObject(textbookDetail)) {
+                                $(".pop_textbook_h2").text(textbookDetail.courseName);
+                                $(".pop_textbook_pic img").attr("src", textbookDetail.coursePic);
+                                $(".editorCharge").text(textbookDetail.chiefEditor);
+                                $(".publisher").text(textbookDetail.productionUnits);
+                                $(".producer").text(textbookDetail.affiliatedUnits);
+                                $(".isbn").text(textbookDetail.courseIsbn);
+                                $(".edition").text(textbookDetail.publishCount);
+                                $(".price").text(textbookDetail.price || '0');
+                                $('.textbookShowHide').fullFadeIn();
+                                $('.textbookShowHide').addClass('maskFadeOut');
+                                $('body').addClass('popOverflow');
+                                $('.textbookShowHide').addClass("detailSuccess");
+                            } else {
+                                alert('暂无数据');
+                            }
+                        }
+                    } else {
+                        alert('暂无数据');
+                    }
+                }
+            });
+        }
+    })
+    //关闭弹窗
+    $('.popMoveDele').click(function(){
+        $('.popSetupShowHide').fullFadeOut();
+        $('.maskDiv').removeClass('maskFadeOut')
+        $('body').removeClass('popOverflow')
+    })
+
+    // 设置上次观看位置
+    var lastChapter = $("#cur" + curProgress + " .catalog_title .clicktitle");
+    if (lastChapter.length > 0) {
+        var lastTips = '上次阅读';
+        var lastBtn = $("<p class='last-btn'>" + lastTips + "</p>");
+        lastChapter.append(lastBtn);
+    }
+    initStuStudyProgress();
+</script>
+<script>
+    $(function(){
+        $('#chapterFocus').focus();
+        $("#chapterFocus").keydown(function(event) {
+            // 监听侧边栏对应详情页第一个聚焦点
+            var keyCode = event.keyCode || event.which;
+            if (keyCode == 9 && event.shiftKey) {
+                // 侧边栏发消息,聚焦点击过的菜单选项
+                window.parent.postMessage(JSON.stringify({type: 'nav_stu_top_focus'}),"*");
+            }
+        });
+    })
+</script>
+</body>
+</html>

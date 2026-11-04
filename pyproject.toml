@@ -1,0 +1,23 @@
+[project]
+name = "xxt"
+version = "0.1.0"
+description = "学习通只读查询 CLI：作业 / 考试 / 章节任务点 / 学习统计 / 资料 / 收件箱"
+requires-python = ">=3.11"
+dependencies = [
+  "httpx>=0.27",
+  "selectolax>=0.3.21",
+  "rich>=13.7",
+]
+
+[project.scripts]
+xxt = "xxt.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/xxt"]
