@@ -82,13 +82,11 @@ $ xxt works 2 --links
 
 ## 给 AI agent 用
 
-仓库里带了一个 skill，`skills/xxt/SKILL.md`，说明命令、状态枚举、以及「哪些结论不能过度承诺」。
+仓库里带了一份 agent 说明：[`skills/xxt/SKILL.md`](skills/xxt/SKILL.md)，写清了命令、状态枚举，
+以及「哪些结论不能过度承诺」（截止时间是推算的、章节 `null` 不等于未完成等）。
 
-```bash
-ln -sfn "$PWD/skills/xxt" ~/.agents/skills/xxt   # 装到用户级，全局可用
-```
-
-装好后 agent 遇到「我还有什么作业没交」这类问题会自动加载它；也可以手动 `/skill:xxt`。
+它只是这个仓库里的一份文件，不往 `~/.agents/skills/` 之类的地方做 symlink。需要用时直接把这份
+SKILL.md 的内容喂给 agent，或者自己拷到 agent 的 skill 目录里。
 
 ## 项目结构
 
