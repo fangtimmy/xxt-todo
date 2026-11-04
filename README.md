@@ -80,6 +80,16 @@ $ xxt works 2 --links
 - 自动登录（cookie 由外部提供）
 - 定时任务与推送
 
+## 给 AI agent 用
+
+仓库里带了一个 skill，`skills/xxt/SKILL.md`，说明命令、状态枚举、以及「哪些结论不能过度承诺」。
+
+```bash
+ln -sfn "$PWD/skills/xxt" ~/.agents/skills/xxt   # 装到用户级，全局可用
+```
+
+装好后 agent 遇到「我还有什么作业没交」这类问题会自动加载它；也可以手动 `/skill:xxt`。
+
 ## 项目结构
 
 ```
@@ -95,4 +105,10 @@ src/xxt/
 ├── context.py    # workEnc / examEnc / stuenc / openc（带磁盘缓存）
 ├── links.py      # 所有直达链接的唯一构造处
 ├── cache.py  models.py  parse.py  render.py  cli.py
+```
+
+```
+skills/xxt/SKILL.md    # agent 用的 skill 说明
+tests/                 # 真实响应 fixture + 解析回归测试
+API.md                 # 接口笔记
 ```
