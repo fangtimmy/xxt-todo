@@ -19,7 +19,7 @@ def _width() -> int | None:
     if explicit and explicit.isdigit():
         return int(explicit)
     if not sys.stdout.isatty():
-        return 118
+        return 140
     return None
 
 
@@ -164,15 +164,15 @@ def print_tasks(
     show_links: bool = False,
 ) -> None:
     table = Table(box=None, header_style="bold", pad_edge=False)
-    table.add_column("类型", style="cyan", no_wrap=True)
+    table.add_column("类型", style="cyan", no_wrap=True, min_width=4)
     if show_course:
-        table.add_column("课程", style="dim", no_wrap=True, max_width=18, overflow="ellipsis")
-    table.add_column("标题", max_width=46, overflow="ellipsis", no_wrap=True)
-    table.add_column("状态", no_wrap=True)
-    table.add_column("剩余", justify="right", no_wrap=True)
-    table.add_column("截止", no_wrap=True)
+        table.add_column("课程", style="dim", no_wrap=True, min_width=12, max_width=20, overflow="ellipsis")
+    table.add_column("标题", max_width=40, overflow="ellipsis", no_wrap=True)
+    table.add_column("状态", no_wrap=True, min_width=6)
+    table.add_column("剩余", justify="right", no_wrap=True, min_width=8)
+    table.add_column("截止", no_wrap=True, min_width=16)
     if show_links:
-        table.add_column("直达链接", style="blue", max_width=52, overflow="ellipsis", no_wrap=True)
+        table.add_column("直达链接", style="blue", max_width=54, overflow="ellipsis", no_wrap=True)
     for t in tasks:
         row = [
             {"work": "作业", "exam": "考试", "chapter": "任务点"}[t.kind.value],
